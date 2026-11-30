@@ -1,0 +1,4 @@
+name,length,width,height,quantity,weight,rotation,stackable
+Washer carton,700,650,900,40,72,upright,yes
+Microwave,560,460,360,90,16,upright,yes
+Glass crate,1600,200,1100,10,60,upright,no

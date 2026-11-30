@@ -1,0 +1,10 @@
+Stowproof command line - binary licence
+
+Copyright (c) 2026 ALGD LTD (company number NI744090), Omagh, Northern Ireland. All rights reserved.
+
+The release binaries in this repository may be downloaded and used free of charge within the limits of
+the free tier, and without those limits with a Stowproof Pro licence key (https://stowproof.com/pro/).
+They may not be modified, decompiled to remove the licence check, or redistributed for sale.
+Full terms: https://stowproof.com/terms/
+
+The example files in examples/ are released under the MIT licence.
