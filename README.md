@@ -11,7 +11,7 @@ rule, nothing on a box that can't carry, payload, delivery order) before it is w
 ```console
 $ stowproof plan examples/order.csv --container 40hc -o plan.json --csv loading-list.csv
 1 container · 140 of 140 boxes loaded · 37.0% of the space used · verified
-   1. 40ft high cube container      140 boxes   37.0%      4920 kg  loaded to 5785 mm
+   1. 40ft high cube container      140 boxes   37.0%      4920 kg  loaded to 5607 mm
 
 $ stowproof verify plan.json
 verified: 140 boxes, no overlaps, inside the walls, every rule kept
