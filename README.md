@@ -24,6 +24,10 @@ rotation `any`/`upright`/`fixed`; stackable `yes`/`no`; stop = delivery stop, 1 
 [examples/job.json](examples/job.json)) can offer several container types with costs; the engine
 picks the cheapest mix.
 
+Palletise first (Pro): `stowproof plan order.csv --container 40hc --pallet euro --pallet-height 1800`
+puts the cartons on pallets, groups identical pallets and loads them; anything too big for a pallet
+goes in loose. Plans come out in loading order: back wall to door, each box after the boxes it rests on.
+
 ## Free and Pro
 
 Without a key the command line keeps the free limits: one container, up to 12 item types, a
