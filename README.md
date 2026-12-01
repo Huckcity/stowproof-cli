@@ -17,8 +17,9 @@ $ stowproof verify plan.json
 verified: 140 boxes, no overlaps, inside the walls, every rule kept
 ```
 
-CSV columns: `name,length,width,height,quantity[,weight,rotation,stackable,stop]` (mm, kg;
-rotation `any`/`upright`/`fixed`; stackable `yes`/`no`; stop = delivery stop, 1 unloaded first).
+CSV columns: `name,length,width,height,quantity[,weight,rotation,stackable,stop,max_load]` (mm, kg;
+rotation `any`/`upright`/`fixed`; stackable `yes`/`no`; stop = delivery stop, 1 unloaded first;
+max_load = most kg a carton may carry on top, everything above it included).
 `--container` takes `20gp`, `40gp`, `40hc`, `45hc`, `trailer`, `53ft`, `euro-pallet`,
 `uk-pallet`, `us-pallet` or a size like `6000x2400x2400`. JSON jobs (see
 [examples/job.json](examples/job.json)) can offer several container types with costs; the engine
